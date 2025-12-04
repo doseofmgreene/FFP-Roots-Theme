@@ -1,0 +1,67 @@
+.info-page .btn {
+    &:focus {
+        outline: none;
+        box-shadow: none;
+    }
+
+    &:visited {
+        color: #fff;
+    }
+
+    border-radius: 80px;
+    font-size: 1.125rem;
+    padding: 0.5rem 1rem;
+
+    @media (min-width: 992px) {
+        padding: 1.345rem 3.69rem;
+    }
+}
+
+.info-page .btn-primary {
+    background-image: linear-gradient(90deg, rgb(0, 180, 255) 0%, rgb(33, 193, 243) 100%);
+    background-image: -moz-linear-gradient(90deg, rgb(0, 180, 255) 0%, rgb(33, 193, 243) 100%);
+    background-image: -webkit-linear-gradient(90deg, rgb(0, 180, 255) 0%, rgb(33, 193, 243) 100%);
+    background-image: -ms-linear-gradient(90deg, rgb(0, 180, 255) 0%, rgb(33, 193, 243) 100%);
+    border: 1px solid transparent;
+    transition: ease 0.5s;
+    color: #fff;
+    box-shadow: 0 4px 10px rgba(110, 168, 254, 0.5);
+    font-size: 0.8rem;
+    font-weight: 600;
+
+    @media (min-width: 768px) {
+        font-size: 1.125rem;
+    }
+
+    &:hover {
+        background-image: linear-gradient(90deg, rgb(33, 193, 243) 0%, rgb(0, 180, 255) 100%);
+        background-image: -moz-linear-gradient(90deg, rgb(33, 193, 243) 0%, rgb(0, 180, 255) 100%);
+        background-image: -webkit-linear-gradient(90deg, rgb(33, 193, 243) 0%, rgb(0, 180, 255) 100%);
+        background-image: -ms-linear-gradient(90deg, rgb(33, 193, 243) 0%, rgb(0, 180, 255) 100%);
+        background-color: transparent;
+        border-color: transparent;
+        color: #04297f;
+    }
+}
+
+.info-page .btn-green {
+    background-image: linear-gradient(90deg, rgb(174, 197, 86) 0%, rgb(174, 197, 86) 100%);
+    background-image: -moz-linear-gradient(90deg, rgb(174, 197, 86) 0%, rgb(174, 197, 86) 100%);
+    background-image: -webkit-linear-gradient(90deg, rgb(174, 197, 86) 0%, rgb(174, 197, 86) 100%);
+    background-image: -ms-linear-gradient(90deg, rgb(174, 197, 86) 0%, rgb(174, 197, 86) 100%);
+    border: 1px solid transparent;
+    transition: ease 0.5s;
+    color: #fff;
+    box-shadow: 0 1px 2px #4f610a;
+    font-size: 0.8rem;
+
+    @media (min-width: 768px) {
+        font-size: 1.125rem;
+    }
+
+    &:hover {
+        background-image: -webkit-linear-gradient(90deg, #8ea536 0%, #8ea536 100%);
+        border-color: #198754;
+        color: #fff;
+    }
+}

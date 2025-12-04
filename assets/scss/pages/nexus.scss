@@ -1,0 +1,356 @@
+.nexus-award {
+	padding: 1rem 0 3rem 0;
+
+	@media (min-width: 768px) {
+		padding: 6.2rem 0 6.4rem;
+	}
+
+	&__text-holder {
+		h2 {
+			line-height: 1.1;
+			letter-spacing: 2.3px;
+			margin-bottom: 1.4rem;
+		}
+
+		p {
+			margin-bottom: 0.8rem;
+
+			@media (min-width: 1400px) {
+				padding-right: 4rem;
+			}
+		}
+
+		.text-holder-item {
+			margin-bottom: 3rem;
+
+			@media (max-width: 575.98px) {
+				margin-bottom: 0;
+			}
+		}
+	}
+	@media (max-width: 767.98px) {
+		.col-md-6 {
+			max-width: 100%;
+			flex: 100%;
+		}
+	}
+
+	&__img-holder {
+		position: relative;
+
+		@media (max-width: 575.98px) {
+			margin-top: 1.5rem;
+		}
+
+		@media (min-width: 1400px) {
+			margin: 0 -1rem 0 -0.4rem;
+		}
+
+		.img-wrap {
+			position: relative;
+
+			@media (min-width: 576px) {
+				max-width: 50%;
+				flex-basis: 50%;
+				margin: 0 auto;
+			}
+
+			&:first-child {
+				margin-top: 4.7rem;
+				z-index: 2;
+
+				@media (max-width: 575.98px) {
+					margin-bottom: 4rem;
+				}
+
+				figure {
+					@media (min-width: 576px) {
+						margin-right: -1.4rem;
+					}
+				}
+
+				.info-circle {
+				@media (min-width: 576px) {
+					right: auto;
+					left: -1.3rem;
+				}
+				}
+			}
+
+			&:last-child {
+				.info-circle {
+				@media (min-width: 576px) {
+					top: -2.4rem;
+				}
+				}
+			}
+		}
+
+		figure {
+			border: 1px solid #198754;
+			background-color: #fff;
+			margin: 0;
+			padding: 1rem;
+		}
+
+		&.multiple-images {
+			justify-content: space-around;
+
+			@media (max-width: 575.98px) {
+				padding: 0 15px;
+			}
+
+			.img-wrap {
+				border: 1px solid #aec556;
+				margin: 0 0 5px;
+				display: flex;
+				flex-wrap: wrap;
+				align-items: center;
+				justify-content: center;
+
+				@media (min-width: 576px) {
+					max-width: 49.4%;
+					flex-basis: 49.5%;
+					margin: 1rem 5px 1rem 0 !important;
+
+					&:nth-child(even) {
+						margin-right: 0 !important;
+					}
+					&.fullwidth{
+						max-width: 100%;
+						flex: 100%;
+					}
+
+				}
+
+				&:first-child {
+					margin-top: 0;
+
+					figure {
+						margin-right: 0;
+					}
+				}
+			}
+
+			figure {
+				border: 0;
+			}
+
+			&.three-image {
+				.img-wrap {
+
+					@media (min-width: 1200px) {
+						max-width: 32.5%;
+						flex-basis: 32.5%;
+					}
+				}
+			}
+		}
+	}
+}
+
+.nexus-works {
+	background: rgb(230, 248, 255);
+	background: -moz-linear-gradient(left, rgba(230, 248, 255, 1) 46%, rgba(213, 222, 231, 1) 13%, rgba(246, 246, 246, 1) 13%);
+	background: -webkit-linear-gradient(left, rgba(230, 248, 255, 1) 46%, rgba(213, 222, 231, 1) 13, rgba(246, 246, 246, 1) 13%);
+	background: linear-gradient(to right, rgba(230, 248, 255, 1) 46%, rgba(213, 222, 231, 1) 13%, rgba(246, 246, 246, 1) 13%);
+	overflow: hidden;
+
+	@media (max-width: 767.98px) {
+		background: rgb(230, 248, 255);
+		background: -moz-linear-gradient(top, rgba(230, 248, 255, 1) 18%, rgba(246, 246, 246, 1) 18%, rgba(246, 246, 246, 1) 18%);
+		background: -webkit-linear-gradient(top, rgba(230, 248, 255, 1) 18%, rgba(246, 246, 246, 1) 18%, rgba(246, 246, 246, 1) 18%);
+		background: linear-gradient(to bottom, rgba(230, 248, 255, 1) 18%, rgba(246, 246, 246, 1) 18%, rgba(246, 246, 246, 1) 18%);
+	}
+
+	&__item {
+
+		&--left,
+		&--right {
+			padding-top: 2rem;
+			padding-bottom: 2rem;
+
+			@media (min-width: 1400px) {
+				padding-top: 5.875rem;
+				padding-bottom: 5.875rem;
+			}
+		}
+
+		&--left {
+			position: relative;
+			padding-bottom: 1rem;
+
+			@media (min-width: 992px) {
+				padding-right: 9rem !important;
+
+				&:after {
+					content: '';
+					background: url("https://evolutionaquausa.com/wp-content/themes/evolution-aqua/images/chart-divider.jpg") no-repeat;
+					width: 96px;
+					height: 694px;
+					position: absolute;
+					right: 0;
+					top: 0;
+				}
+			}
+
+			@media (min-width: 1400px) {
+				&:after {
+					right: 19px;
+				}
+			}
+		}
+
+		&--right {
+			padding-top: 0;
+
+			@media (min-width: 768px) {
+				padding-top: 2rem;
+				padding-bottom: 2em;
+			}
+
+			@media (min-width: 1400px) {
+				padding-top: 5.8rem;
+				padding-bottom: 6em;
+			}
+		}
+	}
+
+	&__text-holder {
+		@media (min-width: 1200px) {
+			padding-left: 3.8rem;
+		}
+
+		h2 {
+			letter-spacing: 2.4px;
+			margin-bottom: 1.3rem;
+		}
+
+		p {
+			margin-bottom: 1.7rem;
+		}
+
+		.btn-wrap {
+			.btn-green {
+				font-weight: 700;
+				padding: 0.6rem 2rem;
+
+				@media (min-width: 576px) {
+					margin-right: 1.7rem;
+				}
+
+				@media (min-width: 1400px) {
+					padding: 1.4rem 3rem;
+				}
+
+				@media (max-width: 575.98px) {
+					width: 100%;
+				}
+
+				&:last-child {
+					margin-right: 0;
+
+					@media (max-width: 575.98px) {
+						margin-top: 0.5rem;
+					}
+
+					@media (min-width: 1400px) {
+						padding: 1.4rem 4.3rem;
+					}
+				}
+			}
+		}
+	}
+
+}
+
+.specifications {
+	padding: 3rem 0;
+
+	@media (min-width: 768px) {
+		padding: 1rem 0;
+	}
+
+	.section-title {
+		h2 {
+			letter-spacing: 2px;
+		}
+	}
+
+	.custom-table {
+		box-shadow: 1.5px 2px 30px 0px rgba(0, 0, 0, 0.05);
+			// border: 1px solid #6ea8fe;
+		border-radius: 6px;
+
+		.table {
+			margin-bottom: 0;
+            margin-top: 0;
+			white-space: nowrap;
+		}
+
+		thead {
+			background-color: #01297f;
+			color: #fff;
+		}
+
+		tbody {
+			background-color: rgba(16, 186, 249, 0.3);
+			color: #000;
+
+			&:nth-of-type(odd) {
+				background-color: rgba(16, 186, 249, 0.15);
+			}
+		}
+
+		th {
+			font-size: 1rem;
+			border-bottom: none;
+		}
+
+		th,
+		td {
+			vertical-align: middle;
+			font-weight: 400;
+			border: 2px solid #fff;
+			padding: 0.85rem;
+			text-align: center;
+		}
+
+		td {
+			font-size: 0.875rem;
+			padding: 1.15rem 0.85rem;
+
+			&:first-child {
+				text-align: left;
+				font-weight: 600;
+
+				.font-normal {
+					font-weight: normal;
+				}
+			}
+
+			img {
+				max-width: 140px;
+				height: auto;
+			}
+		}
+	}
+}
+
+#flexible-layout .nexus-award__item--right {
+	@media (max-width: 575.98px) {
+		margin-top: 0 !important;
+	}
+}
+@media (max-width: 767.98px) {
+	.benefits-block .images-wrap {
+		display: flex;
+	}
+
+	.benefits-block .images-wrap .img-wrap {
+		padding: 0 5px;
+	}
+	.specifications{
+		padding-top: 0;
+	}
+}
